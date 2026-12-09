@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Аяз Атадан хат — балаңызға атымен видео-хат</title>
+<meta name="description" content="Аяз Ата балаңызға атымен видео-хат жібереді: қазақша немесе орысша, баланың суретімен, жасымен және жетістіктерімен. Именное видео-письмо от Аяз Ата на казахском и русском.">
+<meta property="og:title" content="Аяз Атадан хат — именное видео-письмо ребёнку">
+<meta property="og:description" content="Аяз Ата обращается к ребёнку по имени, хвалит за успехи и вписывает его имя в «Книгу самых хороших детей». На казахском или русском.">
+<meta property="og:image" content="https://walluwin.github.io/ayaz-ata/og.jpg">
+<meta property="og:url" content="https://walluwin.github.io/ayaz-ata/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1838">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❄</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0b1838; --night2:#13275a; --ink:#e9eefb; --muted:#a9b6d8; --gold:#f2c86a; --gold2:#d9a441; --gold3:#8a5a12;
+  --cream:#fdf8ec; --red:#c62f3d; --card:rgba(255,255,255,.06); --line:rgba(242,200,106,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,system-ui,sans-serif;background:var(--night);color:var(--ink);line-height:1.55;overflow-x:hidden}
+a{color:var(--gold)}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:700;line-height:1.15}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:0}
+header,main,footer{position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+.logo{font-family:Lora,serif;font-weight:700;color:var(--gold);font-size:20px;text-decoration:none;display:flex;gap:8px;align-items:center}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--muted);padding:7px 14px;font:600 13px Montserrat;cursor:pointer}
+.lang button.on{background:var(--gold);color:var(--night)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:28px;padding-bottom:60px}
+.badge{display:inline-block;border:1px solid var(--line);color:var(--gold);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;margin-bottom:18px}
+.hero h1{font-size:clamp(34px,5vw,56px);margin-bottom:18px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p.lead{font-size:18px;color:var(--muted);margin-bottom:26px;max-width:560px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,#ffd981,#e0a63a);color:#3b2400;font-weight:700;text-decoration:none;padding:16px 28px;border-radius:14px;font-size:17px;box-shadow:0 10px 30px rgba(242,200,106,.3);border:0;cursor:pointer}
+.cta:hover{filter:brightness(1.06)}
+.ghost{display:inline-flex;margin-left:12px;color:var(--ink);text-decoration:none;padding:16px 10px;font-weight:600}
+.price-note{margin-top:16px;font-size:14px;color:var(--muted)}
+.price-note b{color:var(--gold)}
+.phone{justify-self:center;width:min(340px,100%);aspect-ratio:9/16;border-radius:34px;padding:10px;background:linear-gradient(160deg,#2a3f78,#0d1a3f);box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 0 2px var(--line);position:relative}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:26px;background:#000;display:block}
+.phone .switch{position:absolute;left:50%;bottom:-46px;transform:translateX(-50%);display:flex;gap:8px}
+.phone .switch button{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 12px;font:600 12px Montserrat;cursor:pointer}
+.phone .switch button.on{background:var(--gold);color:var(--night)}
+section{padding:70px 0}
+section h2{font-size:clamp(28px,3.6vw,40px);text-align:center;margin-bottom:12px}
+section .sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 40px}
+.orn{display:block;margin:0 auto 14px;width:64px;height:auto}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:24px}
+.card .ic{font-size:30px;margin-bottom:10px}
+.card h3{font-size:20px;margin-bottom:8px;color:var(--gold)}
+.card p{color:var(--muted);font-size:15px}
+.steps .card{position:relative;padding-top:34px}
+.steps .n{position:absolute;top:-16px;left:24px;width:36px;height:36px;border-radius:50%;background:var(--gold);color:var(--night);font:700 18px Lora;display:grid;place-items:center}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.plan{background:var(--card);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:28px 24px;display:flex;flex-direction:column}
+.plan.hot{background:linear-gradient(180deg,rgba(242,200,106,.16),rgba(242,200,106,.04));border-color:var(--gold);transform:translateY(-8px)}
+.plan .tag{align-self:flex-start;background:var(--red);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px;margin-bottom:12px}
+.plan h3{font-size:22px;margin-bottom:6px}
+.plan .pr{font:700 40px Lora;color:var(--gold);margin:10px 0 2px}
+.plan .old{color:var(--muted);text-decoration:line-through;font-size:15px;min-height:22px}
+.plan ul{list-style:none;margin:16px 0 22px;flex:1}
+.plan li{padding:6px 0 6px 26px;position:relative;font-size:15px;color:#d5ddf3}
+.plan li:before{content:"✦";position:absolute;left:0;color:var(--gold)}
+.plan .cta{justify-content:center;font-size:15px;padding:13px}
+.plan .cta.alt{background:transparent;color:var(--gold);border:1px solid var(--gold);box-shadow:none}
+.b2b{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+.b2b .card h3{font-size:19px}
+.b2b .card .pr{font:700 26px Lora;color:var(--gold);margin:6px 0}
+form{background:var(--cream);color:#3b2a12;border-radius:24px;padding:30px;max-width:720px;margin:0 auto;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+form h3{font-size:26px;color:var(--gold3);margin-bottom:4px;text-align:center}
+form .hint{text-align:center;color:#7a6a4a;font-size:14px;margin-bottom:20px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-weight:600;font-size:14px;margin:12px 0 6px}
+input,select,textarea{width:100%;font:500 16px Montserrat;padding:12px 14px;border-radius:12px;border:1.5px solid #e2d2ad;background:#fff;color:#2b1e0b}
+textarea{min-height:84px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold2)}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{margin:0;flex:1;min-width:120px}
+.seg input{display:none}
+.seg span{display:block;text-align:center;padding:11px;border:1.5px solid #e2d2ad;border-radius:12px;background:#fff;cursor:pointer;font-weight:600}
+.seg input:checked+span{background:var(--gold);border-color:var(--gold2);color:#3b2400}
+form .cta{width:100%;justify-content:center;margin-top:22px}
+.small{font-size:13px;color:#7a6a4a;margin-top:10px;text-align:center}
+.faq{max-width:760px;margin:0 auto}
+details{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:18px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary:after{content:"+";color:var(--gold);font-size:22px;line-height:1}
+details[open] summary:after{content:"−"}
+details p{color:var(--muted);margin-top:10px}
+footer{border-top:1px solid rgba(255,255,255,.08);padding:30px 0 90px;color:var(--muted);font-size:14px;text-align:center}
+.float{position:fixed;right:16px;bottom:16px;z-index:5;background:#25d366;color:#fff;border-radius:999px;padding:14px 18px;font-weight:700;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.4);display:flex;gap:8px;align-items:center}
+.inside{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.inside .card{padding:18px}
+.inside .card h3{font-size:17px}
+.inside .card p{font-size:14px}
+[data-ru]{}
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;gap:70px;padding-top:10px}
+  .hero .txt{text-align:center}
+  .hero p.lead{margin-left:auto;margin-right:auto}
+  .ghost{margin-left:0}
+  .grid3,.prices,.b2b,.row{grid-template-columns:1fr}
+  .grid4,.inside{grid-template-columns:1fr 1fr}
+  .plan.hot{transform:none}
+  form{padding:22px 16px}
+  section{padding:50px 0}
+}
+@media (max-width:420px){.grid4,.inside{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<canvas id="snow"></canvas>
+<header class="wrap top">
+  <a class="logo" href="#">❄ <span data-kk="Аяз Атадан хат" data-ru="Письмо от Аяз Ата">Аяз Атадан хат</span></a>
+  <div class="lang"><button data-l="kk" class="on">ҚАЗ</button><button data-l="ru">РУС</button></div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div class="txt">
+    <span class="badge" data-kk="✦ Жаңа жыл 2027 · Қазақша және орысша" data-ru="✦ Новый год 2027 · На казахском и русском">✦ Жаңа жыл 2027 · Қазақша және орысша</span>
+    <h1 data-kk="Аяз Ата балаңызға <em>атымен</em> хат жібереді" data-ru="Аяз Ата пришлёт ребёнку письмо <em>по имени</em>">Аяз Ата балаңызға <em>атымен</em> хат жібереді</h1>
+    <p class="lead" data-kk="1 минуттық видео-хат: Аяз Ата балаңызды атымен атайды, жасын біледі, биылғы жетістіктерін мақтайды, суретін алтын медальонға салып, есімін «Ең жақсы балалар кітабына» алтын әріппен жазады." data-ru="Видео-письмо на минуту: Аяз Ата называет ребёнка по имени, знает его возраст, хвалит за успехи этого года, показывает его фото в золотом медальоне и вписывает имя в «Книгу самых хороших детей».">1 минуттық видео-хат: Аяз Ата балаңызды атымен атайды, жасын біледі, биылғы жетістіктерін мақтайды, суретін алтын медальонға салып, есімін «Ең жақсы балалар кітабына» алтын әріппен жазады.</p>
+    <a class="cta" href="#order" data-kk="Хатқа тапсырыс беру →" data-ru="Заказать письмо →">Хатқа тапсырыс беру →</a>
+    <a class="ghost" href="#prices" data-kk="Бағасы" data-ru="Цены">Бағасы</a>
+    <p class="price-note" data-kk="20 желтоқсанға дейін: <b>1 990 ₸</b> (кейін 2 990 ₸) · 24 сағат ішінде WhatsApp-қа" data-ru="До 20 декабря: <b>1 990 ₸</b> (потом 2 990 ₸) · в WhatsApp за 24 часа">20 желтоқсанға дейін: <b>1 990 ₸</b> (кейін 2 990 ₸) · 24 сағат ішінде WhatsApp-қа</p>
+  </div>
+  <div class="phone">
+    <video id="demo" src="demo_kk.mp4" poster="poster.jpg" playsinline controls preload="none"></video>
+    <div class="switch"><button data-v="kk" class="on">Қазақша</button><button data-v="ru">Русский</button></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <svg class="orn" viewBox="0 0 64 40"><path d="M32 38V20M32 20C26 6 12 4 10 14c-2 8 8 10 10 4M32 20c6-14 20-16 22-6 2 8-8 10-10 4" fill="none" stroke="#f2c86a" stroke-width="3" stroke-linecap="round"/></svg>
+    <h2 data-kk="Хаттың ішінде не бар" data-ru="Что внутри письма">Хаттың ішінде не бар</h2>
+    <p class="sub" data-kk="Әр видео бір балаға арнайы жасалады — шаблон емес, бала өзін естиді және көреді." data-ru="Каждое видео делается под одного ребёнка — он слышит и видит себя, а не шаблон.">Әр видео бір балаға арнайы жасалады — шаблон емес, бала өзін естиді және көреді.</p>
+    <div class="inside">
+      <div class="card"><div class="ic">🗣</div><h3 data-kk="Атымен үндеу" data-ru="Обращение по имени">Атымен үндеу</h3><p data-kk="«Сәлем, қымбатты Айсұлтан!» — есімі дауыспен де, алтын әріппен де." data-ru="«Здравствуй, дорогая Амина!» — имя и голосом, и золотыми буквами.">«Сәлем, қымбатты Айсұлтан!» — есімі дауыспен де, алтын әріппен де.</p></div>
+      <div class="card"><div class="ic">🖼</div><h3 data-kk="Баланың суреті" data-ru="Фото ребёнка">Баланың суреті</h3><p data-kk="Сурет қошқар мүйіз өрнегі бар алтын медальонда." data-ru="Фото в золотом медальоне с орнаментом «қошқар мүйіз».">Сурет қошқар мүйіз өрнегі бар алтын медальонда.</p></div>
+      <div class="card"><div class="ic">⭐</div><h3 data-kk="Нақты мақтау" data-ru="Похвала за дело">Нақты мақтау</h3><p data-kk="Сіз жазған жетістік: «велосипед тебуді үйрендің»." data-ru="Успех, который напишете вы: «научилась кататься на коньках».">Сіз жазған жетістік: «велосипед тебуді үйрендің».</p></div>
+      <div class="card"><div class="ic">📖</div><h3 data-kk="Алтын кітап" data-ru="Золотая книга">Алтын кітап</h3><p data-kk="Есімі «Ең жақсы балалар кітабына» көз алдында жазылады." data-ru="Имя на глазах вписывается в «Книгу самых хороших детей».">Есімі «Ең жақсы балалар кітабына» көз алдында жазылады.</p></div>
+      <div class="card"><div class="ic">🎁</div><h3 data-kk="Сыйлық туралы" data-ru="Про подарок">Сыйлық туралы</h3><p data-kk="«Сыйлығың шыршаның астында күтіп тұр» — сыйлықты ашудың ең жақсы сәті." data-ru="«Подарок уже ждёт под ёлкой» — лучший момент, чтобы его вручить.">«Сыйлығың шыршаның астында күтіп тұр» — сыйлықты ашудың ең жақсы сәті.</p></div>
+      <div class="card"><div class="ic">📜</div><h3 data-kk="Бір өтініш" data-ru="Одна просьба">Бір өтініш</h3><p data-kk="Аяз Атаның тапсырмасы: тісіңді тазала, кітап оқы — ата-ананың көмекшісі." data-ru="Просьба от Аяз Ата: чистить зубки, читать книжки — помощник родителям.">Аяз Атаның тапсырмасы: тісіңді тазала, кітап оқы — ата-ананың көмекшісі.</p></div>
+      <div class="card"><div class="ic">🔤</div><h3 data-kk="Караоке-субтитр" data-ru="Караоке-субтитры">Караоке-субтитр</h3><p data-kk="Сөз айтылғанда жанады — оқуды үйреніп жүрген балаға пайдалы." data-ru="Слово подсвечивается, когда звучит — ребёнок читает вместе с Аяз Ата.">Сөз айтылғанда жанады — оқуды үйреніп жүрген балаға пайдалы.</p></div>
+      <div class="card"><div class="ic">🏅</div><h3 data-kk="PDF + мақтау қағазы" data-ru="PDF + грамота">PDF + мақтау қағазы</h3><p data-kk="Басып шығаруға арналған хат пен «Жылдың ең жақсы баласы» грамотасы." data-ru="Письмо для печати и грамота «Самый хороший ребёнок года».">Басып шығаруға арналған хат пен «Жылдың ең жақсы баласы» грамотасы.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 data-kk="Қалай тапсырыс беру керек" data-ru="Как заказать">Қалай тапсырыс беру керек</h2>
+    <p class="sub" data-kk="Бар-жоғы 3 минут. Видео әдетте бірнеше сағатта дайын болады." data-ru="Всего 3 минуты. Обычно видео готово за несколько часов.">Бар-жоғы 3 минут. Видео әдетте бірнеше сағатта дайын болады.</p>
+    <div class="grid3 steps">
+      <div class="card"><div class="n">1</div><h3 data-kk="Сауалнама" data-ru="Анкета">Сауалнама</h3><p data-kk="Төмендегі форманы толтырыңыз — ол WhatsApp-қа дайын хабарлама болып ашылады. Суретті сонда жібересіз." data-ru="Заполните форму ниже — она откроется в WhatsApp готовым сообщением. Туда же пришлите фото.">Төмендегі форманы толтырыңыз — ол WhatsApp-қа дайын хабарлама болып ашылады. Суретті сонда жібересіз.</p></div>
+      <div class="card"><div class="n">2</div><h3 data-kk="Kaspi төлемі" data-ru="Оплата Kaspi">Kaspi төлемі</h3><p data-kk="Kaspi аударым немесе Kaspi QR. Төлемнен кейін бірден жасай бастаймыз." data-ru="Перевод Kaspi или Kaspi QR. Начинаем сразу после оплаты.">Kaspi аударым немесе Kaspi QR. Төлемнен кейін бірден жасай бастаймыз.</p></div>
+      <div class="card"><div class="n">3</div><h3 data-kk="Видео WhatsApp-та" data-ru="Видео в WhatsApp">Видео WhatsApp-та</h3><p data-kk="24 сағат ішінде видео мен PDF келеді. Есімі қате айтылса — тегін қайта жасаймыз." data-ru="Видео и PDF придут в течение 24 часов. Если имя прозвучит неточно — переделаем бесплатно.">24 сағат ішінде видео мен PDF келеді. Есімі қате айтылса — тегін қайта жасаймыз.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="wrap">
+    <h2 data-kk="Бағасы" data-ru="Цены">Бағасы</h2>
+    <p class="sub" data-kk="Kaspi Объявлениядағы Аяз Ата/Дед Мороз видеолары — 3 000–10 000 ₸. Бізде — арзанырақ және қазақша." data-ru="Видео от Деда Мороза на Kaspi Объявлениях стоят 3 000–10 000 ₸. У нас — дешевле и на казахском.">Kaspi Объявлениядағы Аяз Ата/Дед Мороз видеолары — 3 000–10 000 ₸. Бізде — арзанырақ және қазақша.</p>
+    <div class="prices">
+      <div class="plan">
+        <h3 data-kk="PDF-хат" data-ru="PDF-письмо">PDF-хат</h3>
+        <div class="pr">990 ₸</div><div class="old"></div>
+        <ul>
+          <li data-kk="Атымен жазылған хат, A4" data-ru="Именное письмо, A4">Атымен жазылған хат, A4</li>
+          <li data-kk="«Жылдың ең жақсы баласы» грамотасы" data-ru="Грамота «Самый хороший ребёнок года»">«Жылдың ең жақсы баласы» грамотасы</li>
+          <li data-kk="Басып шығаруға дайын" data-ru="Готово к печати">Басып шығаруға дайын</li>
+        </ul>
+        <a class="cta alt" href="#order" data-pack="pdf" data-kk="Таңдау" data-ru="Выбрать">Таңдау</a>
+      </div>
+      <div class="plan hot">
+        <span class="tag" data-kk="20.12 дейін жеңілдік" data-ru="Скидка до 20.12">20.12 дейін жеңілдік</span>
+        <h3 data-kk="Видео-хат" data-ru="Видео-письмо">Видео-хат</h3>
+        <div class="pr">1 990 ₸</div><div class="old">2 990 ₸</div>
+        <ul>
+          <li data-kk="~1 минуттық атаулы видео" data-ru="Именное видео ~1 минута">~1 минуттық атаулы видео</li>
+          <li data-kk="Сурет, жасы, жетістігі, өтініш" data-ru="Фото, возраст, успехи, просьба">Сурет, жасы, жетістігі, өтініш</li>
+          <li data-kk="Караоке-субтитр" data-ru="Караоке-субтитры">Караоке-субтитр</li>
+          <li data-kk="+ PDF-хат пен грамота тегін" data-ru="+ PDF-письмо и грамота в подарок">+ PDF-хат пен грамота тегін</li>
+        </ul>
+        <a class="cta" href="#order" data-pack="video" data-kk="Тапсырыс беру" data-ru="Заказать">Тапсырыс беру</a>
+      </div>
+      <div class="plan">
+        <h3 data-kk="«Екі тілде»" data-ru="«На двух языках»">«Екі тілде»</h3>
+        <div class="pr">3 490 ₸</div><div class="old"></div>
+        <ul>
+          <li data-kk="Видео қазақша + орысша" data-ru="Видео на казахском + русском">Видео қазақша + орысша</li>
+          <li data-kk="Әжеге де, атаға да" data-ru="И для бабушки, и для дедушки">Әжеге де, атаға да</li>
+          <li data-kk="+ PDF-хат пен грамота" data-ru="+ PDF-письмо и грамота">+ PDF-хат пен грамота</li>
+        </ul>
+        <a class="cta alt" href="#order" data-pack="duo" data-kk="Таңдау" data-ru="Выбрать">Таңдау</a>
+      </div>
+    </div>
+    <div class="b2b">
+      <div class="card">
+        <h3 data-kk="🏫 Балабақша мен сыныпқа" data-ru="🏫 Для садика и класса">🏫 Балабақша мен сыныпқа</h3>
+        <div class="pr" data-kk="990 ₸ / бала" data-ru="990 ₸ / ребёнок">990 ₸ / бала</div>
+        <p data-kk="10 баладан бастап. Әр балаға өз видеосы + бүкіл топқа ортақ құттықтау тегін. Ата-аналар комитетіне ыңғайлы: тізімді Excel-мен жіберсеңіз болды." data-ru="От 10 детей. Каждому своё видео + общее поздравление группе бесплатно. Удобно родкомитету: достаточно прислать список в Excel.">10 баладан бастап. Әр балаға өз видеосы + бүкіл топқа ортақ құттықтау тегін. Ата-аналар комитетіне ыңғайлы: тізімді Excel-мен жіберсеңіз болды.</p>
+      </div>
+      <div class="card">
+        <h3 data-kk="🏢 Компанияларға" data-ru="🏢 Для компаний">🏢 Компанияларға</h3>
+        <div class="pr" data-kk="1 290 ₸ / видео" data-ru="1 290 ₸ / видео">1 290 ₸ / видео</div>
+        <p data-kk="Қызметкерлердің балаларына сыйлық — 30 видеодан бастап. HR мен кәсіподаққа: тізім → 2 күнде барлық видео." data-ru="Подарок детям сотрудников — от 30 видео. Для HR и профсоюза: список → все видео за 2 дня.">Қызметкерлердің балаларына сыйлық — 30 видеодан бастап. HR мен кәсіподаққа: тізім → 2 күнде барлық видео.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="order">
+  <div class="wrap">
+    <form id="f" autocomplete="on">
+      <h3 data-kk="Аяз Атаға хат жазу" data-ru="Написать Аяз Ата">Аяз Атаға хат жазу</h3>
+      <p class="hint" data-kk="Форма WhatsApp-та дайын хабарлама болып ашылады. Төлем — тек видео жасалатынын растағаннан кейін." data-ru="Форма откроется в WhatsApp готовым сообщением. Оплата — только после подтверждения заказа.">Форма WhatsApp-та дайын хабарлама болып ашылады. Төлем — тек видео жасалатынын растағаннан кейін.</p>
+      <label data-kk="Пакет" data-ru="Пакет">Пакет</label>
+      <div class="seg" id="pack">
+        <label><input type="radio" name="pack" value="pdf"><span>PDF · 990 ₸</span></label>
+        <label><input type="radio" name="pack" value="video" checked><span data-kk="Видео · 1 990 ₸" data-ru="Видео · 1 990 ₸">Видео · 1 990 ₸</span></label>
+        <label><input type="radio" name="pack" value="duo"><span data-kk="Екі тілде · 3 490 ₸" data-ru="2 языка · 3 490 ₸">Екі тілде · 3 490 ₸</span></label>
+      </div>
+      <div class="row">
+        <div><label for="name" data-kk="Баланың есімі *" data-ru="Имя ребёнка *">Баланың есімі *</label><input id="name" required maxlength="30" placeholder="Айсұлтан"></div>
+        <div><label for="age" data-kk="Жасы" data-ru="Возраст">Жасы</label><input id="age" type="number" min="1" max="17" placeholder="5"></div>
+      </div>
+      <div class="row">
+        <div><label data-kk="Хат тілі" data-ru="Язык письма">Хат тілі</label>
+          <div class="seg"><label><input type="radio" name="lang" value="kk" checked><span>Қазақша</span></label><label><input type="radio" name="lang" value="ru"><span>Русский</span></label></div></div>
+        <div><label data-kk="Бала" data-ru="Ребёнок">Бала</label>
+          <div class="seg"><label><input type="radio" name="g" value="m" checked><span data-kk="Ұл" data-ru="Мальчик">Ұл</span></label><label><input type="radio" name="g" value="f"><span data-kk="Қыз" data-ru="Девочка">Қыз</span></label></div></div>
+      </div>
+      <label for="praise" data-kk="Биыл немен мақтанамыз? Аяз Атаның сөзімен, «сен» деп (1–2 сөйлем)" data-ru="За что похвалить? Словами Аяз Ата, на «ты» (1–2 предложения)">Биыл немен мақтанамыз? Аяз Атаның сөзімен, «сен» деп (1–2 сөйлем)</label>
+      <textarea id="praise" maxlength="220" data-ph-kk="Мысалы: велосипед тебуді үйрендің, інің Әлиге қамқор болдың" data-ph-ru="Например: ты научилась кататься на коньках и помогаешь маме"></textarea>
+      <label for="advice" data-kk="Аяз Атаның өтініші" data-ru="Просьба от Аяз Ата">Аяз Атаның өтініші</label>
+      <select id="advice">
+        <option value="obey" data-kk="Ата-анаңды тыңда, көмектес" data-ru="Слушайся родителей, помогай им">Ата-анаңды тыңда, көмектес</option>
+        <option value="read" data-kk="Кітапты көбірек оқы" data-ru="Читай побольше книжек">Кітапты көбірек оқы</option>
+        <option value="teeth" data-kk="Күн сайын тісіңді тазала" data-ru="Чисти зубки каждый день">Күн сайын тісіңді тазала</option>
+        <option value="family" data-kk="Бауырларыңа қамқор бол" data-ru="Заботься о братьях и сёстрах">Бауырларыңа қамқор бол</option>
+        <option value="sport" data-kk="Спортпен шұғылдан" data-ru="Занимайся спортом">Спортпен шұғылдан</option>
+        <option value="food" data-kk="Тамағыңды жақсы іш" data-ru="Хорошо кушай">Тамағыңды жақсы іш</option>
+        <option value="study" data-kk="Сабағыңды жақсы оқы" data-ru="Хорошо учись">Сабағыңды жақсы оқы</option>
+        <option value="kind" data-kk="Достарыңа мейірімді бол" data-ru="Будь добрым к друзьям">Достарыңа мейірімді бол</option>
+      </select>
+      <label class="chk" style="display:flex;gap:10px;align-items:center;font-weight:500"><input type="checkbox" id="gift" checked style="width:auto"> <span data-kk="«Сыйлығың шыршаның астында» деп айтсын" data-ru="Сказать «подарок ждёт под ёлкой»">«Сыйлығың шыршаның астында» деп айтсын</span></label>
+      <button class="cta" type="submit" data-kk="WhatsApp-қа жіберу →" data-ru="Отправить в WhatsApp →">WhatsApp-қа жіберу →</button>
+      <p class="small" data-kk="Суретті WhatsApp-та келесі хабарламамен жіберіңіз. Сурет тек видео үшін қолданылады және 7 күннен кейін өшіріледі." data-ru="Фото пришлите в WhatsApp следующим сообщением. Фото используется только для видео и удаляется через 7 дней.">Суретті WhatsApp-та келесі хабарламамен жіберіңіз. Сурет тек видео үшін қолданылады және 7 күннен кейін өшіріледі.</p>
+    </form>
+  </div>
+</section>
+
+<section>
+  <div class="wrap faq">
+    <h2 data-kk="Жиі қойылатын сұрақтар" data-ru="Частые вопросы">Жиі қойылатын сұрақтар</h2>
+    <p class="sub"></p>
+    <details><summary data-kk="Видео қашан дайын болады?" data-ru="Когда будет готово видео?">Видео қашан дайын болады?</summary><p data-kk="Төлемнен кейін 24 сағат ішінде, әдетте бірнеше сағатта. 31 желтоқсанға дейін тапсырыс қабылдаймыз." data-ru="В течение 24 часов после оплаты, обычно за несколько часов. Заказы принимаем до 31 декабря.">Төлемнен кейін 24 сағат ішінде, әдетте бірнеше сағатта. 31 желтоқсанға дейін тапсырыс қабылдаймыз.</p></details>
+    <details><summary data-kk="Есімі дұрыс айтыла ма?" data-ru="Имя произнесут правильно?">Есімі дұрыс айтыла ма?</summary><p data-kk="Иә. Жібермес бұрын тексереміз. Сирек есім болса, қалай айтылатынын жазыңыз. Қате болса — тегін түзетеміз." data-ru="Да, мы проверяем перед отправкой. Если имя редкое — напишите, как оно произносится. Если ошибёмся — исправим бесплатно.">Иә. Жібермес бұрын тексереміз. Сирек есім болса, қалай айтылатынын жазыңыз. Қате болса — тегін түзетеміз.</p></details>
+    <details><summary data-kk="Сурет міндетті ме?" data-ru="Фото обязательно?">Сурет міндетті ме?</summary><p data-kk="Жоқ. Суретсіз медальонда алтын қар ұшқыны болады. Бірақ сурет болса, бала қатты таң қалады." data-ru="Нет. Без фото в медальоне будет золотая снежинка. Но с фото ребёнок удивляется гораздо сильнее.">Жоқ. Суретсіз медальонда алтын қар ұшқыны болады. Бірақ сурет болса, бала қатты таң қалады.</p></details>
+    <details><summary data-kk="Суретім қауіпсіз бе?" data-ru="Безопасно ли отправлять фото ребёнка?">Суретім қауіпсіз бе?</summary><p data-kk="Сурет тек сіздің видеоңызды жасау үшін қолданылады, ешқайда жарияланбайды және 7 күннен кейін өшіріледі." data-ru="Фото используется только для вашего видео, нигде не публикуется и удаляется через 7 дней.">Сурет тек сіздің видеоңызды жасау үшін қолданылады, ешқайда жарияланбайды және 7 күннен кейін өшіріледі.</p></details>
+    <details><summary data-kk="Видеоны қалай көрсетемін?" data-ru="Как лучше показать видео?">Видеоны қалай көрсетемін?</summary><p data-kk="Телефоннан немесе теледидардан. Ең жақсысы — 31 желтоқсан кеші, сыйлықты ашар алдында. Баланың реакциясын түсіріп алыңыз!" data-ru="С телефона или на телевизоре. Лучше всего — вечером 31 декабря, перед тем как открыть подарок. Снимите реакцию ребёнка!">Телефоннан немесе теледидардан. Ең жақсысы — 31 желтоқсан кеші, сыйлықты ашар алдында. Баланың реакциясын түсіріп алыңыз!</p></details>
+    <details><summary data-kk="Ұнамаса ше?" data-ru="А если не понравится?">Ұнамаса ше?</summary><p data-kk="Мәтінді өзгертіп, тегін қайта жасаймыз. Сонда да ұнамаса — ақшаны қайтарамыз." data-ru="Изменим текст и переделаем бесплатно. Если всё равно не понравится — вернём деньги.">Мәтінді өзгертіп, тегін қайта жасаймыз. Сонда да ұнамаса — ақшаны қайтарамыз.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p data-kk="Аяз Атадан хат · Астана · 2026" data-ru="Письмо от Аяз Ата · Астана · 2026">Аяз Атадан хат · Астана · 2026</p>
+    <p style="margin-top:6px"><a id="wa-foot" href="#">WhatsApp</a></p>
+  </div>
+</footer>
+<a class="float" id="wa-float" href="#" aria-label="WhatsApp">💬 WhatsApp</a>
+
+<script>
+const CONFIG = { phone: "77752723090" };   // WhatsApp, тек цифрлар / только цифры
+let L = "kk";
+try { const s = localStorage.getItem("lang"); if (s === "ru" || s === "kk") L = s; } catch (e) {}
+function apply() {
+  document.documentElement.lang = L;
+  document.querySelectorAll("[data-kk]").forEach(el => { const v = el.dataset[L]; if (v != null) el.innerHTML = v; });
+  document.querySelectorAll("[data-ph-kk]").forEach(el => el.placeholder = el.dataset["ph" + (L === "kk" ? "Kk" : "Ru")]);
+  document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.l === L));
+  document.title = L === "kk" ? "Аяз Атадан хат — балаңызға атымен видео-хат" : "Письмо от Аяз Ата — именное видео-письмо ребёнку";
+  const hi = L === "kk" ? "Сәлеметсіз бе! Аяз Атадан хатқа тапсырыс бергім келеді." : "Здравствуйте! Хочу заказать письмо от Аяз Ата.";
+  for (const id of ["wa-float", "wa-foot"]) document.getElementById(id).href = "https://wa.me/" + CONFIG.phone + "?text=" + encodeURIComponent(hi);
+}
+document.querySelectorAll(".lang button").forEach(b => b.onclick = () => { L = b.dataset.l; try { localStorage.setItem("lang", L); } catch (e) {} apply(); });
+apply();
+
+// демо видео
+const demo = document.getElementById("demo");
+document.querySelectorAll(".phone .switch button").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".phone .switch button").forEach(x => x.classList.toggle("on", x === b));
+  demo.src = "demo_" + b.dataset.v + ".mp4"; demo.play().catch(() => {});
+});
+
+// выбор пакета из карточек
+document.querySelectorAll("[data-pack]").forEach(a => a.addEventListener("click", () => {
+  const r = document.querySelector(`input[name=pack][value=${a.dataset.pack}]`); if (r) r.checked = true;
+}));
+
+// заявка → WhatsApp
+document.getElementById("f").addEventListener("submit", e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const r = n => document.querySelector(`input[name=${n}]:checked`).value;
+  const adv = document.getElementById("advice"); const advText = adv.options[adv.selectedIndex].dataset[r("lang") === "kk" ? "kk" : "ru"];
+  const packs = { pdf: "PDF-хат · 990 ₸", video: "Видео-хат · 1 990 ₸", duo: "Екі тілде / 2 языка · 3 490 ₸" };
+  const kk = L === "kk";
+  const lines = [
+    kk ? "Сәлеметсіз бе! Аяз Атадан хатқа тапсырыс:" : "Здравствуйте! Заказ письма от Аяз Ата:",
+    (kk ? "Пакет: " : "Пакет: ") + packs[r("pack")],
+    (kk ? "Есімі: " : "Имя: ") + v("name"),
+    (kk ? "Жасы: " : "Возраст: ") + (v("age") || "—"),
+    (kk ? "Бала: " : "Ребёнок: ") + (r("g") === "f" ? (kk ? "қыз" : "девочка") : (kk ? "ұл" : "мальчик")),
+    (kk ? "Тілі: " : "Язык: ") + (r("lang") === "kk" ? "қазақша" : "русский"),
+    (kk ? "Мақтау: " : "Похвала: ") + (v("praise") || "—"),
+    (kk ? "Өтініш: " : "Просьба: ") + advText,
+    (kk ? "Сыйлық туралы: " : "Про подарок: ") + (document.getElementById("gift").checked ? (kk ? "иә" : "да") : (kk ? "жоқ" : "нет")),
+    "",
+    kk ? "Суретті келесі хабарламамен жіберемін." : "Фото пришлю следующим сообщением."
+  ];
+  window.open("https://wa.me/" + CONFIG.phone + "?text=" + encodeURIComponent(lines.join("\n")), "_blank");
+});
+
+// снег
+const c = document.getElementById("snow"), x = c.getContext("2d"); let fl = [];
+function rs() { c.width = innerWidth; c.height = innerHeight; fl = Array.from({ length: Math.min(90, innerWidth / 12) }, () => ({ x: Math.random() * c.width, y: Math.random() * c.height, r: 1 + Math.random() * 2.5, s: .3 + Math.random() * .9, p: Math.random() * 6 })); }
+rs(); addEventListener("resize", rs);
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+(function loop(t) {
+  x.clearRect(0, 0, c.width, c.height); x.fillStyle = "rgba(255,255,255,.75)";
+  for (const f of fl) { if (!reduce) { f.y += f.s; f.x += Math.sin(t / 1500 + f.p) * .3; if (f.y > c.height) { f.y = -5; f.x = Math.random() * c.width; } } x.beginPath(); x.arc(f.x, f.y, f.r, 0, 6.28); x.fill(); }
+  requestAnimationFrame(loop);
+})(0);
+</script>
+</body>
+</html>
